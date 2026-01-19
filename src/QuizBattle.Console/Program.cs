@@ -12,7 +12,7 @@ const int numberOfQuestions = 3;
 var services = new ServiceCollection();
 
 services.AddInfrastructureRepositories()    // Definierad i QuizBattle.Infrastructure
-        .AddApplicationServices()           // Definierad i QuizBattle.Application
+        .AddApplicationServicesDI()         // <-- uppdaterat anrop
         .AddConsolePresentation();          // Definierad i QuizBattle.Console
 
 // bygg en service provider
